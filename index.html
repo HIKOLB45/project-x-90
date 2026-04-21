@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Навіс Premium 5х4.8м | Технічна Досконалість</title>
+    
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.4.0/model-viewer.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --accent: #00f2ff;
+            --accent-dark: #0088ff;
+            --bg: #050a14;
+            --card-bg: rgba(15, 23, 42, 0.8);
+            --text-main: #e2e8f0;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg);
+            color: var(--text-main);
+            margin: 0;
+            overflow-x: hidden;
+        }
+
+        .hero {
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(rgba(5,10,20,0.7), rgba(5,10,20,0.9)), 
+                        url('image_c96a66.jpg') center/cover;
+            text-align: center;
+            border-bottom: 2px solid var(--accent);
+        }
+
+        h1 { 
+            font-family: 'Orbitron', sans-serif;
+            font-size: 3.5rem; 
+            margin: 0; 
+            background: linear-gradient(to right, #fff, var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-transform: uppercase;
+        }
+
+        /* Стиль вкладок */
+        .tabs-container {
+            max-width: 1100px;
+            margin: -50px auto 40px;
+            background: var(--card-bg);
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(0, 242, 255, 0.2);
+            padding: 20px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+        }
+
+        .tabs-nav {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 30px;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            padding-bottom: 15px;
+        }
+
+        .tab-btn {
+            background: none;
+            border: none;
+            color: #64748b;
+            padding: 10px 25px;
+            cursor: pointer;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 0.9rem;
+            transition: 0.3s;
+            border-radius: 8px;
+        }
+
+        .tab-btn.active {
+            color: var(--accent);
+            background: rgba(0, 242, 255, 0.1);
+            box-shadow: 0 0 15px rgba(0, 242, 255, 0.2);
+        }
+
+        .tab-content { display: none; animation: fadeIn 0.5s ease; }
+        .tab-content.active { display: block; }
+
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+        /* Сітка характеристик */
+        .specs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .spec-card {
+            background: rgba(255,255,255,0.03);
+            padding: 20px;
+            border-radius: 12px;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .spec-card h3 { color: var(--accent); margin-top: 0; font-size: 0.8rem; text-transform: uppercase; }
+        .spec-card p { font-size: 1.2rem; font-weight: 600; margin: 5px 0; }
+
+        /* Галерея */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+        .gallery-grid img { width: 100%; border-radius: 10px; border: 1px solid var(--accent); }
+
+        .btn-main {
+            display: inline-block;
+            background: linear-gradient(45deg, var(--accent-dark), var(--accent));
+            color: #000;
+            padding: 18px 50px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-family: 'Orbitron', sans-serif;
+            font-weight: bold;
+            margin-top: 30px;
+            transition: 0.3s;
+        }
+
+        .btn-main:hover { transform: scale(1.05); box-shadow: 0 0 30px var(--accent); }
+    </style>
+</head>
+<body>
+
+<section class="hero">
+    <h1>Project: Carport 5x4.8</h1>
+    <p style="color: var(--accent); letter-spacing: 5px;">ADVANCED ENGINEERING</p>
+</section>
+
+<div class="tabs-container">
+    <div class="tabs-nav">
+        <button class="tab-btn active" onclick="openTab(event, 'about')">ПРО ОБ'ЄКТ</button>
+        <button class="tab-btn" onclick="openTab(event, 'specs')">ТЕХНІЧНІ ДАНІ</button>
+        <button class="tab-btn" onclick="openTab(event, 'gallery')">ГАЛЕРЕЯ</button>
+    </div>
+
+    <div id="about" class="tab-content active">
+        <h2 style="color: var(--accent);">Потужний захист вашого авто</h2>
+        <p>Цей навіс розроблений для тих, хто цінує надійність та агресивний сучасний дизайн. Конструкція 5х4.8м забезпечує ідеальне перекриття для великого позашляховика або двох компактних авто. Використання посиленого металевого профілю гарантує стабільність навіть при екстремальних снігових навантаженнях.</p>
+        <p>Основна фішка — поєднання легкості форм та броньованої міцності. Кожна деталь пройшла антикорозійну обробку та пофарбована за технологією порошкового напилення.</p>
+        <div style="height: 300px; margin-top: 20px;">
+             <model-viewer src="https://modelviewer.dev/shared-assets/models/Astronaut.glb" auto-rotate camera-controls style="width: 100%; height: 100%;"></model-viewer>
+        </div>
+    </div>
+
+    <div id="specs" class="tab-content">
+        <div class="specs-grid">
+            <div class="spec-card"><h3>Габарити</h3><p>5000 х 4800 мм</p></div>
+            <div class="spec-card"><h3>Матеріал каркасу</h3><p>Сталь S235JR</p></div>
+            <div class="spec-card"><h3>Тип покрівлі</h3><p>Полікарбонат 10мм</p></div>
+            <div class="spec-card"><h3>Опори</h3><p>80х80х3 мм</p></div>
+            <div class="spec-card"><h3>Версія проекту</h3><p>v.5 (Final)</p></div>
+            <div class="spec-card"><h3>Кріплення</h3><p>Анкерне посилене</p></div>
+        </div>
+    </div>
+
+    <div id="gallery" class="tab-content">
+        <div class="gallery-grid">
+            <img src="image_c96a66.jpg" alt="Вигляд 1">
+            <img src="https://via.placeholder.com/500x300/1e293b/00f2ff?text=Технічний+вузол" alt="Вигляд 2">
+        </div>
+    </div>
+
+    <div style="text-align: center;">
+        <a href="https://t.me/твій_нік" class="btn-main">ОТРИМАТИ ПРОЕКТ</a>
+    </div>
+</div>
+
+<script>
+    function openTab(evt, tabName) {
+        var i, tabcontent, tablinks;
+        tabcontent = document.getElementsByClassName("tab-content");
+        for (i = 0; i < tabcontent.length; i++) {
+            tabcontent[i].classList.remove("active");
+        }
+        tablinks = document.getElementsByClassName("tab-btn");
+        for (i = 0; i < tablinks.length; i++) {
+            tablinks[i].classList.remove("active");
+        }
+        document.getElementById(tabName).classList.add("active");
+        evt.currentTarget.classList.add("active");
+    }
+</script>
+
+</body>
+</html>
